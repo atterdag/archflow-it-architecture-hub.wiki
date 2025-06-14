@@ -26,7 +26,7 @@ Here you will find detailed documentation about ArchFlow, covering its product v
     * Learn about ArchFlow's mission and what it aims to achieve.
 * **[Architectural Runway](Architectural-Runway)**
     * A deep dive into ArchFlow's technology stack and infrastructure.
-* **[Work Breakdown (Epics & User Stories)](Work-Breakdown)**
+* **[Work Breakdown (Epics & User Stories)](https://github.com/users/atterdag/projects/2)**
     * Our development roadmap, broken down into actionable tasks.
 * **[C4 Model Integration](C4-Model-Integration)**
     * Details on how Structurizr DSL and Kroki are used for diagramming.
