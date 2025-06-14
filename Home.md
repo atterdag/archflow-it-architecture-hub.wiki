@@ -39,10 +39,10 @@ Here you will find detailed documentation about ArchFlow, covering its product v
 
 ### 🚀 Quick Links for Developers
 
-* [**Repository**](https://github.com/your-username/archflow-it-architecture-hub) - The main ArchFlow codebase.
-* [**Issues**](https://github.com/your-username/archflow-it-architecture-hub/issues) - Track bugs, features, and enhancements.
-* [**Project Board**](https://github.com/your-username/archflow-it-architecture-hub/projects) - Our development planning board.
-* [**README.md**](https://github.com/your-username/archflow-it-architecture-hub/blob/main/README.md) - A quick overview of the project.
+* [**Repository**](https://github.com/atterdag/archflow-it-architecture-hub) - The main ArchFlow codebase.
+* [**Issues**](https://github.com/atterdag/archflow-it-architecture-hub/issues) - Track bugs, features, and enhancements.
+* [**Project Board**](https://github.com/atterdag/archflow-it-architecture-hub/projects) - Our development planning board.
+* [**README.md**](https://github.com/atterdag/archflow-it-architecture-hub/blob/main/README.md) - A quick overview of the project.
 
 ---
 
@@ -54,7 +54,7 @@ If you're new to this wiki or looking for specific information, use the navigati
 To contribute to the ArchFlow wiki, you can clone the wiki repository (separate from the main code repository) or edit pages directly on GitHub.
 
 ```bash
-git clone [https://github.com/your-username/archflow-it-architecture-hub.wiki.git](https://github.com/your-username/archflow-it-architecture-hub.wiki.git)
+git clone [https://github.com/atterdag/archflow-it-architecture-hub.wiki.git](https://github.com/your-username/archflow-it-architecture-hub.wiki.git)
 cd archflow-it-architecture-hub.wiki
 # Edit .md files
 git add .
